@@ -1,0 +1,3 @@
+./data/*
+./predictapp/checkpoints/*
+./predictapp/dataset/*
